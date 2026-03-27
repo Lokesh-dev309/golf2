@@ -1,0 +1,43 @@
+.footer {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  margin-top: auto;
+}
+.footer-inner { padding: var(--space-12) 0 var(--space-6); }
+.footer-top { display: grid; grid-template-columns: 1fr 1.5fr; gap: var(--space-12); margin-bottom: var(--space-8); }
+
+.footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: var(--space-4); }
+.footer-logo .logo-icon { font-size: 1.4rem; }
+.footer-logo .logo-text { font-family: var(--font-heading); font-weight: 800; font-size: 1.2rem; }
+.footer-logo .logo-accent { color: var(--color-primary-light); }
+.footer-brand p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; max-width: 300px; }
+
+.footer-stats { display: flex; gap: var(--space-6); margin-top: var(--space-6); }
+.footer-stat { display: flex; flex-direction: column; }
+.footer-stat strong { font-weight: 700; font-size: 1.1rem; color: var(--text-primary); }
+.footer-stat span { font-size: 0.75rem; color: var(--text-muted); }
+
+.footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); }
+.footer-col { display: flex; flex-direction: column; gap: var(--space-3); }
+.footer-col h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); font-weight: 600; margin-bottom: 4px; }
+.footer-col a { font-size: 0.88rem; color: var(--text-secondary); transition: color var(--transition-fast); }
+.footer-col a:hover { color: var(--color-primary-light); }
+
+.footer-bottom {
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom p { font-size: 0.8rem; color: var(--text-muted); }
+
+@media (max-width: 768px) {
+  .footer-inner { padding: var(--space-8) 0 var(--space-4); }
+  .footer-top { grid-template-columns: 1fr; gap: var(--space-8); text-align: center; }
+  .footer-logo { justify-content: center; margin-left: auto; margin-right: auto; }
+  .footer-brand p { margin: 0 auto; text-align: center; }
+  .footer-stats { justify-content: center; }
+  .footer-links { grid-template-columns: 1fr; text-align: center; }
+  .footer-bottom { flex-direction: column; gap: var(--space-4); text-align: center; }
+}

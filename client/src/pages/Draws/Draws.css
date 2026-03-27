@@ -1,0 +1,33 @@
+.draws-page { min-height: 100vh; padding-bottom: var(--space-20); }
+.draws-list { display: flex; flex-direction: column; gap: var(--space-5); }
+
+.draw-result-card { padding: var(--space-6); }
+.draw-result-card.pending { opacity: 0.7; }
+.draw-result-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--space-5); flex-wrap: wrap; gap: var(--space-4); }
+.draw-header-left { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.draw-header-left h3 { font-size: 1.15rem; margin: 0; }
+.draw-pool-info { text-align: right; }
+.draw-pool-label { display: block; font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+.draw-pool-amount { font-size: 1.4rem; font-weight: 800; font-family: var(--font-heading); }
+
+.draw-result-numbers { margin-bottom: var(--space-5); }
+.draw-numbers-label { display: block; font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-3); }
+.draw-numbers-row { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+.draw-number-reveal { animation: countUp 0.4s ease backwards; }
+
+.draw-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); margin-bottom: var(--space-4); }
+.draw-tier { background: var(--bg-glass); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: var(--space-4); }
+.tier-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3); }
+.tier-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
+.tier-pool { font-size: 0.9rem; font-weight: 700; color: var(--color-secondary); }
+.tier-winners { display: flex; flex-direction: column; gap: 6px; }
+.no-winners { font-size: 0.78rem; color: var(--text-muted); }
+.winner-pill { font-size: 0.75rem; color: var(--color-accent); background: rgba(16,185,129,0.08); padding: 4px 8px; border-radius: var(--radius-sm); border: 1px solid rgba(16,185,129,0.15); }
+.jackpot-rollover { display: block; font-size: 0.72rem; color: var(--color-secondary); margin-top: var(--space-2); }
+
+.draw-footer { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-muted); padding-top: var(--space-3); border-top: 1px solid var(--border-subtle); }
+
+@media (max-width: 768px) {
+  .draw-tiers { grid-template-columns: 1fr; }
+  .draw-numbers-row .draw-number { width: 44px; height: 44px; font-size: 0.9rem; }
+}
